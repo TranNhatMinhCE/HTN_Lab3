@@ -1,0 +1,4 @@
+software_timer.c:20:6:timer2_init	0	static
+software_timer.c:29:6:timer2_set	0	static
+software_timer.c:34:6:timer2_run	8	static
+software_timer.c:50:6:HAL_TIM_PeriodElapsedCallback	0	static
